@@ -1,5 +1,5 @@
 - 👋 Olá, Eu sou @augustovv
-- 💻 Estudante do curso técnico em Desenvolvimento de Sistemas - CEFET-MG 
+- 💻 Técnico em Desenvolvimento de Sistemas - CEFET-MG 
 
 
 <!---
