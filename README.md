@@ -1,5 +1,6 @@
-- 👋 Olá, Eu sou @augustovv
-- 💻 Técnico em Desenvolvimento de Sistemas - CEFET-MG 
+Miguel | Analista de dados
+Estagiário em dados, com experiência em ETL, dashboards e automação.
+SQL · Power BI · Python · Excel
 
 
 <!---
